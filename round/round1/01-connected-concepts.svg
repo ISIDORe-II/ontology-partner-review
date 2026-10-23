@@ -1,0 +1,416 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:cc="http://creativecommons.org/ns#" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd" width="2600" height="2180" viewBox="0 0 2600 2180" role="img" aria-labelledby="title desc" version="1.1" id="svg102" sodipodi:docname="01-connected-concepts-PLedit.svg" inkscape:version="1.4.4 (dcaf3e7, 2026-05-05)">
+  <sodipodi:namedview id="namedview102" pagecolor="#ffffff" bordercolor="#000000" borderopacity="0.25" inkscape:showpageshadow="2" inkscape:pageopacity="0.0" inkscape:pagecheckerboard="0" inkscape:deskcolor="#d1d1d1" inkscape:zoom="0.52084384" inkscape:cx="2088.9179" inkscape:cy="996.4599" inkscape:window-width="1920" inkscape:window-height="1010" inkscape:window-x="1913" inkscape:window-y="-6" inkscape:window-maximized="1" inkscape:current-layer="layer-frames" />
+  <title id="title">Question 1 of 5 - Are the main catalogue, people and access concepts present?</title>
+  <desc id="desc">Catalogue, people and access records. Assessments can be individual or collective; access decisions remain distinct.</desc>
+  <defs id="defs1">
+    <marker style="overflow:visible" id="marker21" refX="0" refY="0" orient="auto-start-reverse" inkscape:stockid="Triangle arrow" markerWidth="1" markerHeight="1" viewBox="0 0 1 1" inkscape:isstock="true" inkscape:collect="always" preserveAspectRatio="xMidYMid">
+      <path transform="scale(0.5)" style="fill:context-stroke;fill-rule:evenodd;stroke:context-stroke;stroke-width:1pt" d="M 5.77,0 -2.88,5 V -5 Z" id="path21" />
+    </marker>
+    <marker style="overflow:visible" id="marker20" refX="0" refY="0" orient="auto-start-reverse" inkscape:stockid="Triangle arrow" markerWidth="1" markerHeight="1" viewBox="0 0 1 1" inkscape:isstock="true" inkscape:collect="always" preserveAspectRatio="xMidYMid">
+      <path transform="scale(0.5)" style="fill:context-stroke;fill-rule:evenodd;stroke:context-stroke;stroke-width:1pt" d="M 5.77,0 -2.88,5 V -5 Z" id="path20" />
+    </marker>
+    <marker style="overflow:visible" id="marker19" refX="0" refY="0" orient="auto-start-reverse" inkscape:stockid="Triangle arrow" markerWidth="1" markerHeight="1" viewBox="0 0 1 1" inkscape:isstock="true" inkscape:collect="always" preserveAspectRatio="xMidYMid">
+      <path transform="scale(0.5)" style="fill:context-stroke;fill-rule:evenodd;stroke:context-stroke;stroke-width:1pt" d="M 5.77,0 -2.88,5 V -5 Z" id="path19" />
+    </marker>
+    <marker markerWidth="0.52499997" markerHeight="0.99999994" refX="0" refY="0" orient="auto-start-reverse" id="CapTriangle" viewBox="0 0 0.525 1" inkscape:stockid="Triangle cap" style="overflow:visible" preserveAspectRatio="xMidYMid" inkscape:isstock="true" inkscape:collect="always">
+      <path style="fill:context-stroke;stroke-linecap:butt" d="M 0,-1 1,0 0,1 -0.05,0 Z" sodipodi:nodetypes="sssssscsss" transform="scale(0.5)" id="path61" />
+    </marker>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" orient="auto" preserveAspectRatio="xMidYMid">
+      <path d="M0 0L10 5L0 10z" fill="#526974" id="path1" />
+    </marker>
+    <marker id="arrow-9" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" orient="auto" preserveAspectRatio="xMidYMid">
+      <path d="M 0,0 10,5 0,10 Z" fill="#526974" id="path1-4" />
+    </marker>
+    <marker id="arrow-5" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" orient="auto" preserveAspectRatio="xMidYMid">
+      <path d="M 0,0 10,5 0,10 Z" fill="#526974" id="path1-1" />
+    </marker>
+    <marker id="arrow-1" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" orient="auto" preserveAspectRatio="xMidYMid" markerUnits="strokeWidth">
+      <path d="M 0,0 10,5 0,10 Z" fill="#526974" id="path1-6" />
+    </marker>
+    <marker id="arrow-12" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="4" markerHeight="12" orient="auto" preserveAspectRatio="none">
+      <path d="M 0,0 10,5 0,10 Z" fill="#526974" id="path1-3" />
+    </marker>
+    <marker id="arrow-12-9" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="2" markerHeight="11" orient="auto" preserveAspectRatio="none">
+      <path d="M 0,0 10,5 0,10 Z" fill="#526974" id="path1-3-3" />
+    </marker>
+    <marker id="arrow-50" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" orient="auto" preserveAspectRatio="xMidYMid">
+      <path d="M 0,0 10,5 0,10 Z" fill="#526974" id="path1-9" />
+    </marker>
+    <marker id="arrow-4" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" orient="auto" preserveAspectRatio="xMidYMid">
+      <path d="M 0,0 10,5 0,10 Z" fill="#526974" id="path1-60" />
+    </marker>
+    <marker id="arrow-2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" orient="auto" preserveAspectRatio="xMidYMid">
+      <path d="M 0,0 10,5 0,10 Z" fill="#526974" id="path1-32" />
+    </marker>
+    <marker id="arrow-8" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" orient="auto" preserveAspectRatio="xMidYMid">
+      <path d="M 0,0 10,5 0,10 Z" fill="#526974" id="path1-5" />
+    </marker>
+    <marker id="arrow-3" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" orient="auto" preserveAspectRatio="xMidYMid">
+      <path d="M 0,0 10,5 0,10 Z" fill="#526974" id="path1-41" />
+    </marker>
+    <marker id="arrow-7" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" orient="auto" preserveAspectRatio="xMidYMid">
+      <path d="M 0,0 10,5 0,10 Z" fill="#526974" id="path1-7" />
+    </marker>
+    <marker id="arrow-0" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" orient="auto" preserveAspectRatio="xMidYMid">
+      <path d="M 0,0 10,5 0,10 Z" fill="#526974" id="path1-90" />
+    </marker>
+    <marker id="arrow-93" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" orient="auto" preserveAspectRatio="xMidYMid">
+      <path d="M 0,0 10,5 0,10 Z" fill="#526974" id="path1-44" />
+    </marker>
+    <marker id="arrow-0-4" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" orient="auto" preserveAspectRatio="xMidYMid">
+      <path d="M 0,0 10,5 0,10 Z" fill="#526974" id="path1-90-9" />
+    </marker>
+    <marker id="arrow-29" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" orient="auto" preserveAspectRatio="xMidYMid">
+      <path d="M 0,0 10,5 0,10 Z" fill="#526974" id="path1-13" />
+    </marker>
+    <marker id="arrow-76" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" orient="auto" preserveAspectRatio="xMidYMid">
+      <path d="M 0,0 10,5 0,10 Z" fill="#526974" id="path1-36" />
+    </marker>
+    <marker id="arrow-00" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" orient="auto" preserveAspectRatio="xMidYMid">
+      <path d="M 0,0 10,5 0,10 Z" fill="#526974" id="path1-14" />
+    </marker>
+    <marker id="arrow-5-7" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" orient="auto" preserveAspectRatio="xMidYMid">
+      <path d="M 0,0 10,5 0,10 Z" fill="#526974" id="path1-1-7" />
+    </marker>
+    <marker id="arrow-78" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" orient="auto" preserveAspectRatio="xMidYMid">
+      <path d="M 0,0 10,5 0,10 Z" fill="#526974" id="path1-35" />
+    </marker>
+    <marker id="arrow-1-1" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" orient="auto" preserveAspectRatio="xMidYMid" markerUnits="strokeWidth">
+      <path d="M 0,0 10,5 0,10 Z" fill="#526974" id="path1-6-8" />
+    </marker>
+    <marker id="arrow-5-7-9" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" orient="auto" preserveAspectRatio="xMidYMid">
+      <path d="M 0,0 10,5 0,10 Z" fill="#526974" id="path1-1-7-8" />
+    </marker>
+    <marker id="arrow-38" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" orient="auto" preserveAspectRatio="xMidYMid">
+      <path d="M 0,0 10,5 0,10 Z" fill="#526974" id="path1-37" />
+    </marker>
+    <marker id="arrow-76-6" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" orient="auto" preserveAspectRatio="xMidYMid">
+      <path d="M 0,0 10,5 0,10 Z" fill="#526974" id="path1-36-2" />
+    </marker>
+    <marker id="arrow-76-6-8" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" orient="auto" preserveAspectRatio="xMidYMid">
+      <path d="M 0,0 10,5 0,10 Z" fill="#526974" id="path1-36-2-2" />
+    </marker>
+    <marker id="arrow-76-6-8-2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" orient="auto" preserveAspectRatio="xMidYMid">
+      <path d="M 0,0 10,5 0,10 Z" fill="#526974" id="path1-36-2-2-9" />
+    </marker>
+    <marker id="arrow-15" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" orient="auto" preserveAspectRatio="xMidYMid">
+      <path d="M 0,0 10,5 0,10 Z" fill="#526974" id="path1-2" />
+    </marker>
+    <marker id="arrow-89" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" orient="auto" preserveAspectRatio="xMidYMid">
+      <path d="M 0,0 10,5 0,10 Z" fill="#526974" id="path1-27" />
+    </marker>
+    <marker id="arrow-38-3" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" orient="auto" preserveAspectRatio="xMidYMid">
+      <path d="M 0,0 10,5 0,10 Z" fill="#526974" id="path1-37-1" />
+    </marker>
+    <marker id="arrow-38-3-4" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" orient="auto" preserveAspectRatio="xMidYMid">
+      <path d="M 0,0 10,5 0,10 Z" fill="#526974" id="path1-37-1-1" />
+    </marker>
+  </defs>
+  <g inkscape:groupmode="layer" inkscape:label="Background" id="layer-background">
+    <rect width="100%" height="100%" fill="#f4f8fa" id="rect1" />
+    <text x="48" y="67" font-family="Arial" font-size="40px" font-weight="700" fill="#17324d" id="text1">Question 1 of 5 - Are the main catalogue, people and access concepts present?</text>
+    <text x="103.10506" y="121.12411" font-family="Arial" font-size="24px" fill="#60717d" id="text2">Begin at ← START HERE in each area. Dashed links mean that a connection is optional.</text>
+  </g>
+  <g inkscape:groupmode="layer" inkscape:label="Visible group frames" id="layer-frames">
+    <g id="frame-catalogue" inkscape:label="A · Catalogue concepts frame">
+      <rect x="45" y="175" width="1510" height="750" rx="25" fill="#fff3c7" fill-opacity=".32" stroke="#a66d00" stroke-width="5" id="rect2" style="stroke-dasharray:5,5;stroke-dashoffset:0" />
+      <rect x="67.212585" y="155.21259" width="642.10797" height="47.574829" rx="14.817876" fill="#fff3c7" stroke="#a66d00" stroke-width="4.42517" id="rect3" />
+      <text x="87" y="188" font-family="Arial" font-size="25px" font-weight="700" fill="#a66d00" id="text3">A · Catalogue concepts — existing EVORAO model</text>
+    </g>
+    <text x="1390.9249" y="596.60614" font-family="Arial" font-size="18px" font-weight="700" fill="#526974" id="text10-3-7-3" transform="rotate(-0.35326459)" style="text-align:center;text-anchor:middle;fill:#fb30f5;fill-opacity:1"><tspan sodipodi:role="line" id="tspan122" x="1347.3048" y="596.60614">may</tspan><tspan sodipodi:role="line" id="tspan123" x="1347.3048" y="619.10614">inform</tspan><tspan sodipodi:role="line" x="1347.3048" y="641.60614" id="tspan124">access</tspan><tspan sodipodi:role="line" x="1347.3048" y="664.10614" id="tspan125">evaluation</tspan></text>
+    <polyline points="850,430 850,755" fill="none" stroke="#526974" stroke-width="4" marker-end="url(#arrow-9)" id="polyline10-8-4-8" style="stroke:#fe17ff;stroke-width:3.85182;stroke-dasharray:7.70365;stroke-dashoffset:10.3999;stroke-opacity:1;marker-end:url(#marker19)" transform="matrix(-1,0,0,2.2487145,2294.0835,-468.2912)" />
+    <text x="874.58948" y="420.06467" font-family="Arial" font-size="18px" font-weight="700" fill="#526974" id="text10-0" transform="rotate(-1.015339)">access may be funded by</text>
+    <g id="frame-people" inkscape:label="C · People and organisations frame">
+      <rect x="1600" y="175" width="955" height="750" rx="25" fill="#e8f1fb" fill-opacity=".32" stroke="#2e70b1" stroke-width="5" id="rect4" style="stroke-dasharray:5,5;stroke-dashoffset:0" />
+      <rect x="1622.1479" y="155.14796" width="603.50519" height="47.704082" rx="13.927043" fill="#e8f1fb" stroke="#2e70b1" stroke-width="4.29592" id="rect5" />
+      <text x="1642" y="188" font-family="Arial" font-size="25px" font-weight="700" fill="#2e70b1" id="text5">C · People and organisations</text>
+    </g>
+    <g id="frame-access" inkscape:label="B - Access-management concepts frame" transform="matrix(1.0026451,0,0,0.95869976,-6.7081341,40.502614)" style="stroke-width:5.15229;stroke-dasharray:none">
+      <rect x="45.01815" y="991.37738" width="2509.9636" height="1044.9391" rx="24.999638" fill="#fde7f1" fill-opacity="0.32" stroke="#b03a72" stroke-width="5" id="rect6" style="stroke-width:5.18948;stroke-dasharray:5.18948, 5.18948;stroke-dashoffset:0" />
+      <rect x="207.40109" y="969.90857" width="762.22101" height="47.197811" rx="17.589716" fill="#fde7f1" stroke="#b03a72" stroke-width="4.80219" id="rect7" style="stroke-width:5.15229;stroke-dasharray:none" />
+      <text x="229" y="1002.5075" font-family="Arial" font-size="25px" font-weight="700" fill="#b03a72" id="text7" style="stroke-width:5.15229;stroke-dasharray:none">B · Access-management concepts — proposed model</text>
+    </g>
+    <g id="entity-access-channel" data-entity="Access channel" transform="translate(-492.0537,-632.72241)">
+      <rect x="1583.4675" y="1635.9047" width="285.30331" height="130.76701" rx="12.906579" fill="#fbeaf1" stroke="#a43d69" stroke-width="2.93491" id="rect88" />
+      <text x="1725.2483" y="1659.5629" text-anchor="middle" font-family="Arial, sans-serif" font-size="22px" font-weight="600" fill="#17384d" id="text91">Access channel</text>
+      <text x="1730" y="1726" text-anchor="middle" font-family="Arial, sans-serif" font-size="18px" font-weight="400" fill="#2b3942" id="text95"><tspan x="1730" dy="0" id="tspan92">web page or ordering API</tspan><tspan x="1730" dy="21" id="tspan93">through which a request arrives</tspan></text>
+    </g>
+    <text x="1130.2251" y="1048.9188" font-family="Arial" font-size="20px" font-weight="700" fill="#b03a72" id="text76-7">proposed new concept</text>
+    </g>
+  <g inkscape:groupmode="layer" inkscape:label="Connectors behind entities" id="layer-connectors">
+    <g id="connector-service-subtype" inkscape:label="subtype" transform="translate(75.6196,180.38242)" style="fill:#15745f;fill-opacity:1">
+      <text x="520" y="468" font-family="Arial" font-size="18px" font-weight="700" fill="#526974" id="text8" style="fill:#15745f;fill-opacity:1">subtype</text>
+    </g>
+    <g id="connector-product-subtype" inkscape:label="subtype" transform="translate(15.221434,180.26974)">
+      <polyline points="755,480 1125,480 1125,520" fill="none" stroke="#526974" stroke-width="4" marker-end="url(#arrow)" id="polyline8" style="stroke:#15745f;stroke-opacity:1" />
+      <text x="1000" y="468" font-family="Arial" font-size="18px" font-weight="700" fill="#526974" id="text9" style="stroke:none;stroke-opacity:1;fill:#15745f;fill-opacity:1">subtype</text>
+    </g>
+    <g id="connector-collection-link" inkscape:label="grouped in" transform="rotate(-90.259751,463.57368,204.00689)">
+      <polyline points="390,430 390,755" fill="none" stroke="#526974" stroke-width="4" marker-end="url(#arrow)" id="polyline9" />
+      <text x="594.38641" y="-389.14838" font-family="Arial" font-size="18px" font-weight="700" fill="#526974" id="text10" transform="rotate(89.244412)">grouped in</text>
+    </g>
+    <g id="connector-pathogen-link" inkscape:label="has context" transform="rotate(-89.823267,544.6543,913.71288)">
+      <polyline points="850,430 850,755" fill="none" stroke="#526974" stroke-width="4" marker-end="url(#arrow)" id="polyline10" transform="matrix(0.00619608,1.0923257,-0.5771607,0.00712999,1450.1615,-185)" />
+      <text x="766.62787" y="-1040.1736" font-family="Arial" font-size="18px" font-weight="700" fill="#526974" id="text11" transform="rotate(89.465692)">has 1 or more related pathogen(s)</text>
+    </g>
+    <g id="connector-taxon-link" inkscape:label="identifies" transform="translate(-802.28499,-205.56526)">
+      <polyline points="1120,820 1175,820" fill="none" stroke="#526974" stroke-width="4" marker-end="url(#arrow)" id="polyline11" transform="rotate(89.515604,1141.8627,813.86228)" />
+      <text x="1144.4575" y="808.63733" font-family="Arial" font-size="18px" font-weight="700" fill="#526974" id="text12">has 1 related scientific taxon</text>
+    </g>
+    <g id="connector-person-subtype" inkscape:label="kind of Agent">
+      <polyline points="2078,400 2078,455 1825,455 1825,500" fill="none" stroke="#526974" stroke-width="4" marker-end="url(#arrow)" id="polyline12" style="stroke:#418e7e;stroke-opacity:1" />
+      <rect x="1832" y="421" width="143" height="31" rx="7" fill="#f4f8fa" id="rect13" />
+    </g>
+    <g id="connector-organisation-subtype" inkscape:label="organisation-subtype">
+      <polyline points="2078,455 2330,455 2330,500" fill="none" stroke="#526974" stroke-width="4" marker-end="url(#arrow)" id="polyline13" style="stroke:#418e7e;stroke-opacity:1" />
+    </g>
+    <g id="connector-provider-subtype" inkscape:label="provider is an organisation" transform="matrix(-0.90716258,0,0,1.0042987,3872.2012,2.8599079)">
+      <polyline points="2330,640 2330,690 1825,690 1825,740" fill="none" stroke="#526974" stroke-width="4" marker-end="url(#arrow)" id="polyline14" style="stroke:#15745f;stroke-opacity:1" />
+    </g>
+    <g id="connector-ri-subtype" inkscape:label="RI is an organisation" transform="translate(-571.70625,4.6669897)">
+      <polyline points="2330,640 2330,740" fill="none" stroke="#526974" stroke-width="4" marker-end="url(#arrow)" id="polyline15" style="stroke:#15745f;stroke-opacity:1" />
+      <text x="2430.1726" y="708.50024" font-family="Arial" font-size="18px" font-weight="700" fill="#526974" id="text15">RI is an organisation</text>
+    </g>
+    <text x="2084.5781" y="685.88477" font-family="Arial" font-size="18px" font-weight="700" fill="#526974" id="text9-5-2-1" style="fill:#15745f;fill-opacity:1;stroke:none;stroke-opacity:1">subtype</text>
+    <text x="1683.5781" y="680.88477" font-family="Arial" font-size="18px" font-weight="700" fill="#526974" id="text9-5-2" style="fill:#15745f;fill-opacity:1;stroke:none;stroke-opacity:1">subtype</text>
+    <text x="2134.7981" y="445.6188" font-family="Arial" font-size="18px" font-weight="700" fill="#526974" id="text9-5-1" style="fill:#15745f;fill-opacity:1;stroke:none;stroke-opacity:1">subtype</text>
+    <g id="connector-offer-funding" inkscape:label="Offer may have funding source" transform="matrix(-0.00510337,-0.98648493,1.1256912,-0.00447227,315.46523,768.27013)">
+      <polyline points="390,430 390,755" fill="none" stroke="#526974" stroke-width="4" marker-end="url(#arrow-78)" id="polyline9-0" style="marker-end:url(#arrow-78);stroke-dasharray:16,8;stroke-dashoffset:0" />
+    </g>
+    <g id="connector-person-user-account" data-source="User account" data-target="Person" data-relation="sioc:account_of" inkscape:label="User account / account holder / Person">
+      <path d="M2460,1094 L2581.7741,1094 L2581.7741,575.70102 L2544,575.70102" fill="none" stroke="#fe17ff" stroke-width="5.69516" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#marker20)" />
+      <text x="2480" y="955" text-anchor="middle" font-family="Arial, sans-serif" font-size="21" font-weight="700" fill="#fe17ff">account holder</text>
+      <text x="2480" y="982" text-anchor="middle" font-family="Arial, sans-serif" font-size="19" font-weight="600" fill="#fe17ff">sioc:account_of</text>
+    </g>
+    <g id="connector-person-organisation" data-source="Person" data-target="Organisation" data-relation="org:memberOf" data-optional="true" data-status="proposed-reuse" inkscape:label="Person / can be member of or affiliated with / Organisation; proposed optional link">
+      <path d="M2183,580 L1996,580" fill="none" stroke="#28689d" stroke-width="4" stroke-dasharray="10 8" stroke-linecap="round" marker-end="url(#arrow)" />
+      <text x="2089" y="523" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#28689d"><tspan x="2089">can be member of /</tspan><tspan x="2089" dy="24">affiliated with</tspan></text>
+      <text x="2089" y="614" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" font-weight="600" fill="#28689d">org:memberOf</text>
+    <text x="2089" y="638" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" font-weight="600" fill="#28689d">proposed link</text></g>
+    <g id="connector-account-role" inkscape:label="account role" transform="translate(-92)">
+      <path d="m 2370.0332,1129.2656 v 482.8303" fill="none" stroke="#28689d" stroke-width="12.3308" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)" id="path14" style="stroke-width:5.79341;stroke-dasharray:none" />
+      <text x="2261.4238" y="1514.1191" text-anchor="middle" font-family="Arial, sans-serif" font-size="23px" font-weight="700" fill="#28689d" id="text16">sioc:has_function</text>
+    </g>
+    <g id="connector-role-permission" inkscape:label="role permission" transform="translate(-4)">
+      <path d="m 2275,1770 v 75" fill="none" stroke="#28689d" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)" id="path16" />
+      <text x="2129.083" y="1811.16" text-anchor="middle" font-family="Arial, sans-serif" font-size="23px" font-weight="700" fill="#28689d" id="text17">sioca:has_permission</text>
+    </g>
+    <g id="bounded-relation-requester" data-source="Access request" data-target="User account" data-relation="requester" data-optional="false" inkscape:label="Access request / requester account / User account"><path d="M962,1145 L2009.68,1145" fill="none" stroke="#718993" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)" /><text x="1650" y="1128" text-anchor="middle" font-family="Arial, sans-serif" font-size="21" font-weight="700" fill="#526974" paint-order="stroke" stroke="#f4f8fa" stroke-width="6" stroke-linejoin="round">requester account</text></g><g id="bounded-relation-items" data-source="Access request" data-target="Requested item" data-relation="items" data-optional="false" inkscape:label="Access request / requested item / Requested item"><path d="M521,1230 L365,1230" fill="none" stroke="#718993" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)" /><text x="440" y="1208" text-anchor="middle" font-family="Arial, sans-serif" font-size="21" font-weight="700" fill="#526974" paint-order="stroke" stroke="#f4f8fa" stroke-width="6" stroke-linejoin="round">requested item</text></g><g id="bounded-relation-project" data-source="Access request" data-target="Project context" data-relation="project" data-optional="false" inkscape:label="Access request / project context / Project context"><path d="M620,1315 L620,1417" fill="none" stroke="#718993" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)" /><text x="635" y="1380" text-anchor="start" font-family="Arial, sans-serif" font-size="21" font-weight="700" fill="#526974" paint-order="stroke" stroke="#f4f8fa" stroke-width="6" stroke-linejoin="round">has project context</text></g><g id="bounded-relation-evaluation" data-source="Access evaluation" data-target="Access request" data-relation="evaluation" data-optional="true" inkscape:label="Access evaluation / evaluates / Access request"><path d="M1156,1300 L962,1300" fill="none" stroke="#718993" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)" stroke-dasharray="11 9" /><text x="1060" y="1280" text-anchor="middle" font-family="Arial, sans-serif" font-size="21" font-weight="700" fill="#526974" paint-order="stroke" stroke="#f4f8fa" stroke-width="6" stroke-linejoin="round">evaluates</text></g><g id="bounded-relation-decision" data-source="Access request" data-target="Access decision" data-relation="decision" data-optional="true" inkscape:label="Access request / may have decision / Access decision"><path d="M962,1180 L1793,1180" fill="none" stroke="#718993" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)" stroke-dasharray="11 9" /><text x="1580" y="1165" text-anchor="middle" font-family="Arial, sans-serif" font-size="21" font-weight="700" fill="#526974" paint-order="stroke" stroke="#f4f8fa" stroke-width="6" stroke-linejoin="round">may have decision</text></g><g id="bounded-relation-informs" data-source="Access evaluation" data-target="Access decision" data-relation="informs" data-optional="true" inkscape:label="Access evaluation / may inform / Access decision"><path d="M1580,1350 L1793,1350" fill="none" stroke="#718993" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)" stroke-dasharray="11 9" /><text x="1685" y="1330" text-anchor="middle" font-family="Arial, sans-serif" font-size="21" font-weight="700" fill="#526974" paint-order="stroke" stroke="#f4f8fa" stroke-width="6" stroke-linejoin="round">may inform</text></g><g id="bounded-relation-panel" data-source="Access evaluation" data-target="Evaluation panel" data-relation="panel" data-optional="true" inkscape:label="Access evaluation / panel context / Evaluation panel"><path d="M1250,1549 L1250,1637" fill="none" stroke="#718993" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)" stroke-dasharray="11 9" /><text x="1265" y="1600" text-anchor="start" font-family="Arial, sans-serif" font-size="21" font-weight="700" fill="#526974" paint-order="stroke" stroke="#f4f8fa" stroke-width="6" stroke-linejoin="round">has panel context</text></g><g id="bounded-relation-provision" data-source="Access request" data-target="Access provision" data-relation="provision" data-optional="true" inkscape:label="Access request / may have provision / Access provision"><path d="M920,1315 L920,1930 L1458,1930" fill="none" stroke="#718993" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)" stroke-dasharray="11 9" /><text x="1195" y="1910" text-anchor="middle" font-family="Arial, sans-serif" font-size="21" font-weight="700" fill="#526974" paint-order="stroke" stroke="#f4f8fa" stroke-width="6" stroke-linejoin="round">may have provision</text></g><g id="bounded-relation-authorises" data-source="Access decision" data-target="Access provision" data-relation="authorises" data-optional="true" inkscape:label="Access decision / may authorise / Access provision"><path d="M1960,1416 L1960,1880 L1818,1880" fill="none" stroke="#718993" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)" stroke-dasharray="11 9" /><text x="1920" y="1590" text-anchor="middle" font-family="Arial, sans-serif" font-size="21" font-weight="700" fill="#526974" paint-order="stroke" stroke="#f4f8fa" stroke-width="6" stroke-linejoin="round">may authorise</text></g><g id="bounded-relation-quotation" data-source="Access request" data-target="Quotation" data-relation="quotation" data-optional="true" inkscape:label="Access request / may have quotation / Quotation"><path d="M521,1280 L390,1280 L390,1495 L210,1495 L210,1532" fill="none" stroke="#718993" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)" stroke-dasharray="11 9" /><text x="230" y="1477" text-anchor="middle" font-family="Arial, sans-serif" font-size="21" font-weight="700" fill="#526974" paint-order="stroke" stroke="#f4f8fa" stroke-width="6" stroke-linejoin="round">may have quotation</text></g><g id="bounded-relation-invoice" data-source="Access request" data-target="Invoice" data-relation="invoice" data-optional="true" inkscape:label="Access request / may have invoice / Invoice"><path d="M521,1280 L390,1280 L390,1725 L495,1725 L495,1810 L476,1810" fill="none" stroke="#718993" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)" stroke-dasharray="11 9" /><text x="480" y="1708" text-anchor="middle" font-family="Arial, sans-serif" font-size="21" font-weight="700" fill="#526974" paint-order="stroke" stroke="#f4f8fa" stroke-width="6" stroke-linejoin="round">may have invoice</text></g><g id="bounded-relation-feedback" data-source="Access request" data-target="User feedback" data-relation="feedback" data-optional="true" inkscape:label="Access request / may have feedback / User feedback"><path d="M840,1315 L840,1785 L700,1785 L700,1810" fill="none" stroke="#718993" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)" stroke-dasharray="11 9" /><text x="725" y="1765" text-anchor="middle" font-family="Arial, sans-serif" font-size="21" font-weight="700" fill="#526974" paint-order="stroke" stroke="#f4f8fa" stroke-width="6" stroke-linejoin="round">may have feedback</text></g><g id="bounded-relation-provision-feedback" data-source="Access provision" data-target="User feedback" data-relation="provision-feedback" data-optional="true" inkscape:label="Access provision / may have feedback / User feedback"><path d="M1458,1960 L888,1960" fill="none" stroke="#718993" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)" stroke-dasharray="11 9" /><text x="1190" y="1945" text-anchor="middle" font-family="Arial, sans-serif" font-size="21" font-weight="700" fill="#526974" paint-order="stroke" stroke="#f4f8fa" stroke-width="6" stroke-linejoin="round">may have feedback</text></g><g id="bounded-relation-channel" data-source="Access request" data-target="Access channel" data-relation="channel" data-optional="true" inkscape:label="Access request / may use channel / Access channel"><path d="M962,1080 L1040,1080 L1040,1070 L1091,1070" fill="none" stroke="#718993" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)" stroke-dasharray="11 9" /><text x="1025" y="1015" text-anchor="middle" font-family="Arial, sans-serif" font-size="21" font-weight="700" fill="#526974" paint-order="stroke" stroke="#f4f8fa" stroke-width="6" stroke-linejoin="round"><tspan x="1025" dy="0">received</tspan><tspan x="1025" dy="1.22em">through</tspan></text></g></g>
+  <g id="layer-manual-connectors" inkscape:groupmode="layer" inkscape:label="Manual connectors moved from frames and entities">
+    <g id="connector-provider-membership" data-source="Provider" data-target="ResearchInfrastructure" data-relation="evorao:memberOfRi" inkscape:label="Provider member of Research infrastructure" transform="translate(1539.0994,-990.61105)">
+      <polyline points="440,1825 555,1825" fill="none" stroke="#526974" stroke-width="4" marker-end="url(#arrow-5)" stroke-dasharray="10, 8" id="polyline24-1" style="marker-end:url(#arrow-5)" transform="matrix(1.3662054,0,0,1,-161.13038,0)" />
+      <rect x="425" y="1781" width="190" height="31" rx="7" fill="#f4f8fa" id="rect24-5" />
+      <text x="440.33481" y="1805" font-family="Arial" font-size="18px" font-weight="700" fill="#526974" id="text24-2">can be member of</text>
+    <text x="520" y="1855" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" font-weight="600" fill="#526974">evorao:memberOfRi</text></g>
+    <g id="group-manual-relations" inkscape:label="Manual catalogue, requester and offer relations">
+      <text x="854.25647" y="335.29114" font-family="Arial" font-size="18px" font-weight="700" fill="#526974" id="text10-3" transform="rotate(-1.015339)" style="fill:#fb30f5;fill-opacity:1">provided by</text>
+      <polyline points="755,480 1125,480 1125,520" fill="none" stroke="#526974" stroke-width="4" marker-end="url(#arrow-1)" id="polyline8-5" style="marker-end:url(#arrow-1);stroke:#15745f;stroke-opacity:1" transform="matrix(-1.0135373,0,0,0.99833248,1692.2384,181.67471)" />
+      <polyline points="850,430 850,755" fill="none" stroke="#526974" stroke-width="4" marker-end="url(#arrow-9)" id="polyline10-8" style="stroke:#15745f;stroke-opacity:1;marker-end:url(#CapTriangle)" transform="matrix(1,0,0,0.89732862,-77.466221,-17.748556)" />
+      <text x="1763.6271" y="674.38501" font-family="Arial" font-size="18px" font-weight="700" fill="#526974" id="text24">provider is an organisation</text>
+      <polyline points="850,430 850,755" fill="none" stroke="#526974" stroke-width="4" marker-end="url(#arrow-9)" id="polyline10-8-4-7-0" style="stroke:#fc43fe;stroke-opacity:1;marker-end:url(#marker21)" transform="matrix(1,0,0,-2.1459218,-749.69398,2036.2028)" />
+      <text x="115.7046" y="884.39417" font-family="Arial" font-size="18px" font-weight="700" fill="#526974" id="text10-3-8" transform="rotate(0.39164244)" style="fill:#fb26f4;fill-opacity:1"><tspan sodipodi:role="line" id="tspan119" x="115.7046" y="884.39417">corresponds to exactly</tspan><tspan sodipodi:role="line" x="115.7046" y="906.89417" id="tspan100">one Product or Service</tspan><tspan sodipodi:role="line" x="115.7046" y="929.39417" id="tspan121" /><tspan sodipodi:role="line" x="115.7046" y="951.89417" id="tspan2" /></text>
+      <polyline points="390,430 390,755" fill="none" stroke="#526974" stroke-width="4" marker-end="none" id="polyline9-4" style="fill:#2efe11;fill-opacity:1;stroke:#fe17ff;stroke-width:4.00032;stroke-dasharray:none;stroke-opacity:1;marker-end:none" transform="matrix(0.01159519,-0.79655993,-2.5576479,-0.00361125,2739.9567,645.96334)" />
+      <polyline points="850,430 850,755" fill="none" stroke="#526974" stroke-width="4" marker-end="url(#arrow-9)" id="polyline10-8-4" style="stroke:#fe17ff;stroke-width:5.41758;stroke-dasharray:none;stroke-opacity:1;marker-end:url(#marker20)" transform="matrix(1,0,0,1.2337264,795.76304,-199.28448)" />
+    </g>
+  </g>
+  <g inkscape:groupmode="layer" inkscape:label="Grouped entities" id="layer-entities">
+    <g id="group-catalogue-concepts" inkscape:label="A - Catalogue concept entities">
+      <g id="entity-product-or-service" inkscape:label="Product or Service" transform="translate(-334.91898,-29.411773)">
+        <rect x="389.96881" y="254.96883" width="766.98132" height="161.40968" rx="18.911869" fill="#fff3c7" stroke="#a66d00" stroke-width="3.93764" id="rect29" />
+        <text x="412" y="289" font-family="Arial" font-size="29px" font-weight="700" fill="#17324d" id="text29">Product or Service</text>
+        <text x="412" y="334" font-family="Arial" font-size="20px" font-weight="700" fill="#a66d00" id="text30">evorao:ProductOrService — abstract</text>
+        <text x="412" y="366" text-anchor="start" font-family="Arial" font-size="23px" font-weight="400" fill="#27343d" id="text31"><tspan x="412" dy="0" id="tspan30">Shared description of a catalogue offer</tspan></text>
+        <g id="start-here-catalogue" inkscape:label="Start here" transform="translate(-34.559303,-23.039535)">
+          <rect id="start-here-catalogue-background" x="745.40521" y="289.30707" width="144" height="28" rx="14" fill="#fff3c7" stroke="#a66d00" stroke-width="2" style="fill:#fff308;fill-opacity:1" />
+          <text xml:space="preserve" x="817.40521" y="309.30707" id="text67" font-family="Arial" font-size="16px" font-weight="700" text-anchor="middle" fill="#a66d00" stroke="none"><tspan sodipodi:role="line" id="tspan46" x="817.40521" y="309.30707">← START HERE</tspan></text>
+        </g>
+      </g>
+      <g id="entity-service" inkscape:label="Service" transform="matrix(0.99997183,0,0,1.0106528,851.32166,174.29785)">
+        <rect x="109.91268" y="524.91333" width="436.04581" height="194.33705" rx="14.809102" fill="#e3f2ed" stroke="#15745f" stroke-width="3.82337" id="rect31" />
+        <text x="152" y="559" font-family="Arial" font-size="17px" font-weight="700" fill="#15745f" id="text32">DIRECT SUBTYPE</text>
+        <text x="152" y="597" font-family="Arial" font-size="29px" font-weight="700" fill="#17324d" id="text33">Service</text>
+        <text x="152" y="642" font-family="Arial" font-size="20px" font-weight="700" fill="#15745f" id="text34">evorao:Service</text>
+        <text x="152" y="674" text-anchor="start" font-family="Arial" font-size="23px" font-weight="400" fill="#27343d" id="text35"><tspan x="152" dy="0" id="tspan34">Intangible offer</tspan><tspan x="152" dy="31.74" id="tspan35">Description detailed in Question 2</tspan></text>
+        </g>
+      <g id="entity-product" inkscape:label="Product" transform="translate(-450.27634,181.87321)">
+        <rect x="859.99603" y="524.99603" width="480.06393" height="192.43898" rx="16.30406" fill="#e3f2ed" stroke="#15745f" stroke-width="3.99207" id="rect35" />
+        <text x="882" y="559" font-family="Arial" font-size="17px" font-weight="700" fill="#15745f" id="text36">DIRECT SUBTYPE</text>
+        <text x="882" y="597" font-family="Arial" font-size="29px" font-weight="700" fill="#17324d" id="text37">Product</text>
+        <text x="882" y="642" font-family="Arial" font-size="20px" font-weight="700" fill="#15745f" id="text38">evorao:Product</text>
+        <text x="882" y="674" text-anchor="start" font-family="Arial" font-size="23px" font-weight="400" fill="#27343d" id="text39"><tspan sodipodi:role="line" id="tspan106" x="882" y="674"><tspan x="882" id="tspan38">Tangible offer; Also has several</tspan></tspan><tspan sodipodi:role="line" id="tspan107" x="882" y="702.75"><tspan x="882" dy="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0" id="tspan10">subtypes that will be reviewed in Question 3</tspan></tspan></text>
+      </g>
+      <g id="entity-collection" inkscape:label="Collection" transform="translate(935.40379,-575.54111)">
+        <rect x="90" y="765" width="390" height="125" rx="18" fill="#fff3c7" stroke="#a66d00" stroke-width="4" id="rect39" />
+        <text x="112" y="799" font-family="Arial" font-size="25px" font-weight="700" fill="#17324d" id="text40">Collection</text>
+        <text x="112" y="840" font-family="Arial" font-size="20px" font-weight="700" fill="#a66d00" id="text41">evorao:Collection</text>
+        <text x="112" y="872" text-anchor="start" font-family="Arial" font-size="19px" font-weight="400" fill="#27343d" id="text42"><tspan x="112" dy="0" id="tspan41">Groups offers e.g.for a specific call</tspan></text>
+      </g>
+      <g id="entity-pathogen-identification" inkscape:label="Pathogen identification" transform="translate(-380.53203,-320.00717)">
+        <rect x="559.91791" y="764.91791" width="460.36884" height="139.82933" rx="14.797569" fill="#fff3c7" stroke="#a66d00" stroke-width="3.83586" id="rect42" />
+        <text x="582" y="799" font-family="Arial" font-size="24px" font-weight="700" fill="#17324d" id="text43">Pathogen identification</text>
+        <text x="582" y="839" font-family="Arial" font-size="20px" font-weight="700" fill="#a66d00" id="text44">evorao:PathogenIdentification</text>
+        <text x="582" y="871" text-anchor="start" font-family="Arial" font-size="19px" font-weight="400" fill="#27343d" id="text45"><tspan sodipodi:role="line" id="tspan104" x="582" y="871"><tspan x="582" dy="0 0 0 0 0 0 0 0" id="tspan44">Can be Broad (e.g. Any virus)</tspan></tspan><tspan sodipodi:role="line" x="582" y="894.75" id="tspan109"><tspan x="582" id="tspan110">or specific (e.g. Andes virus)</tspan></tspan></text>
+      </g>
+      <g id="entity-taxon" inkscape:label="Taxon" transform="translate(-1054.4196,-117.58927)">
+        <rect x="1180.2384" y="765.23822" width="265.88065" height="185.47722" rx="15.193181" fill="#fff3c7" stroke="#a66d00" stroke-width="4.4765" id="rect45" />
+        <text x="1202" y="799" font-family="Arial" font-size="25px" font-weight="700" fill="#17324d" id="text46">Taxon</text>
+        <text x="1202" y="840" font-family="Arial" font-size="20px" font-weight="700" fill="#a66d00" id="text47">evorao:Taxon</text>
+        <text x="1202" y="872" text-anchor="start" font-family="Arial" font-size="19px" font-weight="400" fill="#27343d" id="text48"><tspan x="1202" dy="0" id="tspan47">Scientific identity</tspan></text>
+      </g>
+      <text x="147.76299" y="775.33264" text-anchor="start" font-family="Arial" font-size="19px" font-weight="400" fill="#27343d" id="text45-1"><tspan sodipodi:role="line" id="tspan104-4" x="147.76299" y="775.33264"><tspan x="147.76299" dy="0" id="tspan44-2">Broad (e.g.<tspan style="font-style:italic" id="tspan111">Viruses</tspan>)</tspan></tspan><tspan sodipodi:role="line" x="147.76299" y="799.08264" id="tspan114"><tspan x="147.76299" id="tspan110-2">or specific (e.g.<tspan style="font-style:italic" id="tspan115" /></tspan></tspan><tspan sodipodi:role="line" x="147.76299" y="822.87878" id="tspan116"><tspan x="147.76299" id="tspan117"><tspan style="font-style:italic" id="tspan118">Orthohantavirus andesense</tspan>)</tspan></tspan></text>
+    </g>
+    <g id="group-people-organisations-concepts" inkscape:label="C - People and organisation concept entities">
+      <g id="entity-agent" inkscape:label="Person or organisation">
+        <rect x="1835" y="255" width="485" height="155" rx="18" fill="#e8f1fb" stroke="#2e70b1" stroke-width="4" id="rect48" />
+        <text x="1857" y="289" font-family="Arial" font-size="25" font-weight="700" fill="#17324d" id="text49">Person or organisation</text>
+        <text x="1857" y="330" font-family="Arial" font-size="20" font-weight="700" fill="#2e70b1" id="text50">foaf:Agent</text>
+        <text x="1857" y="362" text-anchor="start" font-family="Arial" font-size="20" font-weight="400" fill="#27343d" id="text51"><tspan x="1857" dy="0" id="tspan50">Common actor used by catalogue and access</tspan></text>
+        <g id="start-here-people" inkscape:label="Start here" transform="translate(21.119574,-23.039535)">
+          <rect id="start-here-people-background" x="2135.615" y="287.98117" width="144" height="28" rx="14" fill="#e8f1fb" stroke="#2e70b1" stroke-width="2" style="fill:#fff308;fill-opacity:1" />
+          <text xml:space="preserve" x="2207.615" y="307.98117" id="text67-4" font-family="Arial" font-size="16px" font-weight="700" text-anchor="middle" fill="#2e70b1" stroke="none"><tspan sodipodi:role="line" id="tspan46-8" x="2207.615" y="307.98117">← START HERE</tspan></text>
+        </g>
+      </g>
+      <g id="entity-person" inkscape:label="Person" transform="translate(538.33008,5.3568028)">
+        <rect x="1645" y="505" width="360" height="135" rx="18" fill="#e8f1fb" stroke="#2e70b1" stroke-width="4" id="rect51" style="stroke:#15745f;stroke-opacity:1" />
+        <text x="1667" y="539" font-family="Arial" font-size="25px" font-weight="700" fill="#17324d" id="text52">Person</text>
+        <text x="1667" y="580" font-family="Arial" font-size="20px" font-weight="700" fill="#2e70b1" id="text53">foaf:Person</text>
+        <text x="1667" y="612" text-anchor="start" font-family="Arial" font-size="19px" font-weight="400" fill="#27343d" id="text54"><tspan x="1667" dy="0" id="tspan53">A foaf:Agent</tspan></text>
+      </g>
+      <g id="entity-organisation" inkscape:label="Organisation" transform="translate(-455.0315,2.3334949)">
+        <rect x="2149.8303" y="504.83044" width="300.79056" height="135.33911" rx="15.039528" fill="#e8f1fb" stroke="#2e70b1" stroke-width="3.66088" id="rect54" style="stroke:#15745f;stroke-opacity:1" />
+        <text x="2172" y="539" font-family="Arial" font-size="25px" font-weight="700" fill="#17324d" id="text55">Organisation</text>
+        <text x="2172" y="580" font-family="Arial" font-size="20px" font-weight="700" fill="#2e70b1" id="text56">foaf:Organization</text>
+        <text x="2172" y="612" text-anchor="start" font-family="Arial" font-size="19px" font-weight="400" fill="#27343d" id="text57"><tspan x="2172" dy="0" id="tspan56">A foaf:Agent</tspan></text>
+      </g>
+      <g id="entity-provider" inkscape:label="Provider" transform="translate(-30,6)">
+        <rect x="1645" y="745" width="360" height="140" rx="18" fill="#e8f1fb" stroke="#2e70b1" stroke-width="4" id="rect57" style="stroke:#15745f;stroke-opacity:1" />
+        <text x="1667" y="795" font-family="Arial" font-size="25px" font-weight="700" fill="#17324d" id="text58">Provider</text>
+        <text x="1667" y="826" font-family="Arial" font-size="20px" font-weight="700" fill="#2e70b1" id="text59">evorao:Provider</text>
+        <text x="1667" y="858" text-anchor="start" font-family="Arial" font-size="19px" font-weight="400" fill="#27343d" id="text60"><tspan x="1667" dy="0" id="tspan59">Organisation offering access</tspan></text>
+      </g>
+      <g id="entity-research-infrastructure" inkscape:label="Research infrastructure" transform="translate(-10.879848,5.3568028)">
+        <rect x="2150" y="745" width="360" height="140" rx="18" fill="#e8f1fb" stroke="#2e70b1" stroke-width="4" id="rect60" style="stroke:#15745f;stroke-opacity:1" />
+        <text x="2172" y="789" font-family="Arial" font-size="23px" font-weight="700" fill="#17324d" id="text61">Research infrastructure</text>
+        <text x="2172" y="828" font-family="Arial" font-size="20px" font-weight="700" fill="#2e70b1" id="text62">evorao:ResearchInfrastructure</text>
+        <text x="2172" y="860" text-anchor="start" font-family="Arial" font-size="19px" font-weight="400" fill="#27343d" id="text63"><tspan x="2172" dy="0" id="tspan62">Organisation</tspan></text>
+      </g>
+    </g>
+    <g id="group-access-management-concepts" inkscape:label="B - Access-management concept entities">
+      <g id="entity-access-request" inkscape:label="Access request" transform="translate(421.05214,-46)">
+        <rect x="100.00872" y="1092.3508" width="440.72324" height="268.93994" rx="15.866035" fill="#fde7f1" stroke="#b03a72" stroke-width="4.01746" id="rect63" />
+        <text x="122" y="1144" font-family="Arial" font-size="17px" font-weight="700" fill="#b03a72" id="text64">CASE RECORD</text>
+        <text x="122" y="1182" font-family="Arial" font-size="29px" font-weight="700" fill="#17324d" id="text65">Access request</text>
+        <text x="122" y="1227" font-family="Arial" font-size="20px" font-weight="700" fill="#b03a72" id="text66">proposed new concept</text>
+        <text x="107.48536793608339" y="1262.6004278442101" text-anchor="start" font-family="Arial" font-size="20" font-weight="400" fill="#27343d" id="text68"><tspan x="107.48536793608339" dy="0">requester account: User account</tspan><tspan x="107.48536793608339" dy="1.22em">Project context + Requested items</tspan><tspan x="107.48536793608339" dy="1.22em">may have decisions and provision</tspan></text>
+        <g id="start-here-access" inkscape:label="Start here" transform="translate(53.758916,-9.5998063)">
+          <rect id="start-here-access-background" x="317.24664" y="1170.6528" width="144" height="28" rx="14" fill="#fde7f1" stroke="#b03a72" stroke-width="2" style="fill:#fff308;fill-opacity:1" />
+          <text xml:space="preserve" x="389.24664" y="1190.6528" id="text67-9" font-family="Arial" font-size="16px" font-weight="700" text-anchor="middle" fill="#b03a72" stroke="none"><tspan sodipodi:role="line" id="tspan46-6" x="389.24664" y="1190.6528">← START HERE</tspan></text>
+        </g>
+      </g>
+      <g id="entity-evaluation" inkscape:label="Access evaluation" transform="translate(386.348,146.46751)">
+        <rect x="770.05615" y="1110.0563" width="423.88657" height="292.99188" rx="15.259916" fill="#fde7f1" stroke="#b03a72" stroke-width="4.11239" id="rect68" />
+        <text x="792" y="1144" font-family="Arial" font-size="17px" font-weight="700" fill="#b03a72" id="text69">EVALUATION RECORD</text>
+        <text x="792" y="1182" font-family="Arial" font-size="29px" font-weight="700" fill="#17324d" id="text70">Access evaluation</text>
+        <text x="843.48792" y="1146.2076" font-family="Arial" font-size="19.579px" font-weight="700" fill="#b03a72" id="text71" transform="scale(0.9388411,1.065143)" style="stroke-width:1.22369"><tspan x="843.48792" dy="0" id="text71-line-1" style="stroke-width:1.22369">proposed new concept</tspan><tspan x="843.48792" dy="24.473734" id="text71-line-2" style="stroke-width:1.22369">candidate schema:Review reuse</tspan></text>
+        <text x="791.95552857377" y="1281.63328350648" text-anchor="start" font-family="Arial" font-size="21" font-weight="400" fill="#27343d" id="text73"><tspan x="791.95552857377" dy="0">issued by: Person or body</tspan><tspan x="791.95552857377" dy="1.22em">recorded by: User account</tspan><tspan x="791.95552857377" dy="1.22em">collective: based on evaluations</tspan><tspan x="791.95552857377" dy="1.22em">criteria, conclusion, rationale</tspan></text>
+      </g>
+      <g id="entity-decision" inkscape:label="Access decision" transform="translate(364.60936,70.886008)">
+        <rect x="1428.9672" y="1091.2538" width="386.61789" height="253.91811" rx="13.918242" fill="#fde7f1" stroke="#b03a72" stroke-width="3.65619" id="rect73" />
+        <text x="1458" y="1144" font-family="Arial" font-size="17px" font-weight="700" fill="#b03a72" id="text74">DECISION RECORD</text>
+        <text x="1462" y="1182" font-family="Arial" font-size="29px" font-weight="700" fill="#17324d" id="text75">Access decision</text>
+        <text x="1462" y="1227" font-family="Arial" font-size="20px" font-weight="700" fill="#b03a72" id="text76">proposed new concept</text>
+        <text x="1462" y="1259" text-anchor="start" font-family="Arial" font-size="23px" font-weight="400" fill="#27343d" id="text77"><tspan x="1462" dy="0" id="tspan76">outcome, rationale and conditions</tspan></text>
+      </g>
+      <g id="entity-selection-panel" inkscape:label="Selection panel" transform="translate(281.91668,187.16159)">
+        <rect x="769.75287" y="1449.7526" width="354.50351" height="189.66058" rx="12.762126" fill="#e8f1fb" stroke="#2e70b1" stroke-width="3.50635" stroke-dasharray="12, 9" id="rect77" style="fill:#fde7f1;fill-opacity:1;stroke:#b03a72;stroke-width:3.506;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1" />
+        <text x="792" y="1484" font-family="Arial" font-size="17px" font-weight="700" fill="#2e70b1" id="text78" style="fill:#b03a72;fill-opacity:1">EVALUATION GROUP</text>
+        <text x="792" y="1522" font-family="Arial" font-size="25px" font-weight="700" fill="#17324d" id="text79">Evaluation panel</text>
+        <text x="791.8784924154648" y="1561.26339116388" font-family="Arial" font-size="17" font-weight="700" fill="#2e70b1" id="text80" style="fill:#b03a72;fill-opacity:1">proposed; foaf:Group candidate</text>
+        <text x="791.9751283703149" y="1589.15533871925" text-anchor="start" font-family="Arial" font-size="21" font-weight="400" fill="#27343d" id="text81"><tspan x="791.9751283703149" dy="0">optional collective body</tspan><tspan x="791.9751283703149" dy="1.22em">members are Persons</tspan></text>
+      </g>
+      <g id="entity-quotation" inkscape:label="Quotation" transform="translate(-20.557841,-208.09485)">
+        <rect x="79.89917" y="1739.8979" width="300.68286" height="183.41978" rx="15.034143" fill="#efecfb" stroke="#6752c7" stroke-width="3.79719" stroke-dasharray="12, 9" id="rect81" style="fill:#fde7f1;fill-opacity:1;stroke:#b03a72;stroke-width:3.797;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1" />
+        <text x="102" y="1774" font-family="Arial" font-size="17px" font-weight="700" fill="#6752c7" id="text82" style="fill:#b94d7f;fill-opacity:1">INFORM ABOUT PAYMENT</text>
+        <text x="102" y="1812" font-family="Arial" font-size="24px" font-weight="700" fill="#17324d" id="text83">Quotation</text>
+        <text x="102" y="1884" text-anchor="start" font-family="Arial" font-size="18px" font-weight="400" fill="#27343d" id="text85"><tspan x="102" dy="0" id="tspan84">retained formal quotation</tspan><tspan x="102" dy="24.84" id="tspan85">price and validity</tspan></text>
+        <text x="104.29111" y="1849.3678" font-family="Arial" font-size="15px" font-weight="700" fill="#b03a72" id="text66-5-6-4">candidate for reuse: frapo:Quotation</text>
+      </g>
+      <g id="entity-provision" inkscape:label="Access provision" transform="translate(418.55842,57.078347)">
+        <rect x="1040.0869" y="1740.0869" width="359.82617" height="185.18587" rx="17.991308" fill="#efecfb" stroke="#6752c7" stroke-width="4.17383" id="rect89" style="fill:#fde7f1;fill-opacity:1;stroke:#b84b7f;stroke-opacity:1" />
+        <text x="1062" y="1810" font-family="Arial" font-size="24px" font-weight="700" fill="#17324d" id="text90">Access provision</text>
+        <text x="1062" y="1882" text-anchor="start" font-family="Arial" font-size="19px" font-weight="400" fill="#27343d" id="text92"><tspan x="1062" dy="0" id="tspan91">planned or completed work,</tspan><tspan x="1062" dy="1.25em" id="text92-line-2">delivery or output details</tspan></text>
+        <text x="1072.908" y="1777.6766" font-family="Arial" font-size="17px" font-weight="700" fill="#2e70b1" id="text-provision-kind" style="fill:#b03a72;fill-opacity:1">OPTIONAL FOLLOW-UP</text>
+        <text x="1059.7211" y="1832.4445" font-family="Arial" font-size="17px" font-weight="700" fill="#b03a72" id="text-provision-term">proposed new concept</text>
+      </g>
+      <g id="entity-invoice" inkscape:label="Invoice" transform="translate(-1367.8291,-5.366023)">
+        <rect x="1519.9" y="1739.8998" width="324.48541" height="170.20033" rx="16.22427" fill="#efecfb" stroke="#6752c7" stroke-width="3.79981" stroke-dasharray="12, 9" id="rect92" style="fill:#fde7f1;fill-opacity:1;stroke:#b03a72;stroke-width:3.8;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1" />
+        <text x="1542" y="1774" font-family="Arial" font-size="17px" font-weight="700" fill="#6752c7" id="text93" style="fill:#b84b7f;fill-opacity:1">FINALISE PAYMENT</text>
+        <text x="1542" y="1812" font-family="Arial" font-size="24px" font-weight="700" fill="#17324d" id="text94">Invoice</text>
+        <text x="1542" y="1884" text-anchor="start" font-family="Arial" font-size="18px" font-weight="400" fill="#27343d" id="text96"><tspan x="1542" dy="0" id="tspan95">actual invoice for payment</tspan><tspan x="1542" dy="1.2em" id="text96-line-2">when invoicing is used</tspan></text>
+        <text x="1537.7649" y="1855.9022" font-family="Arial" font-size="15px" font-weight="700" fill="#b03a72" id="text66-5-6-0">candidate for reuse: frapo:Invoice</text>
+      </g>
+      <g id="entity-feedback" inkscape:label="User feedback" transform="translate(-1463.6218,70.326091)">
+        <rect x="1992" y="1740" width="360" height="170" rx="18" fill="#edf2f4" stroke="#526974" stroke-width="4" stroke-dasharray="12, 9" id="rect96" style="fill:#fde7f1;fill-opacity:1;stroke:#b84b7f;stroke-opacity:1;stroke-dasharray:none" />
+        <text x="2024" y="1774" font-family="Arial" font-size="17px" font-weight="700" fill="#526974" id="text97" style="fill:#b7487d;fill-opacity:1">FOLLOW-UP</text>
+        <text x="2022" y="1812" font-family="Arial" font-size="24px" font-weight="700" fill="#17324d" id="text98">User feedback</text>
+        <text x="2021.952713272362" y="1876.83655574142" text-anchor="start" font-family="Arial" font-size="19.7844px" font-weight="400" fill="#27343d" id="text100"><tspan x="2021.952713272362" dy="0" id="tspan99" style="stroke-width:1.16379">review of request, requested item,</tspan><tspan x="2021.952713272362" dy="23.741322" id="text100-line-2" style="stroke-width:1.16379">provision or catalogue offer</tspan></text>
+        <text x="2024.16996" y="1845.614309" font-family="Arial" font-size="15px" font-weight="700" fill="#b03a72" id="text-feedback-term">candidate for reuse: schema:UserReview</text>
+      </g>
+      <g id="entity-project-context" inkscape:label="Project context" transform="translate(320.00001,307.99999)">
+        <rect x="99.616356" y="1109.6163" width="306.62302" height="250.29333" rx="11.038428" fill="#fde7f1" stroke="#b03a72" stroke-width="3.23272" id="rect63-2-0" />
+        <text x="122" y="1144" font-family="Arial" font-size="17px" font-weight="700" fill="#b03a72" id="text64-7-2">CASE RECORD</text>
+        <text x="122" y="1182" font-family="Arial" font-size="29px" font-weight="700" fill="#17324d" id="text65-9-8">Project context</text>
+        <text x="122" y="1227" font-family="Arial" font-size="20px" font-weight="700" fill="#b03a72" id="text66-5-6">proposed new concept</text>
+        <text x="113.69939" y="1261.0752" text-anchor="start" font-family="Arial" font-size="23px" font-weight="400" fill="#27343d" id="text68-4-0"><tspan sodipodi:role="line" x="113.69939" y="1261.0752" id="tspan8-6">scientific reason for access</tspan><tspan sodipodi:role="line" x="113.69939" y="1289.8252" id="tspan11">and related project details</tspan><tspan sodipodi:role="line" x="113.69939" y="1318.5752" id="tspan6" /></text>
+      </g>
+      <g id="entity-requested-item" inkscape:label="Requested item" transform="translate(-41.601213,4.8834889)">
+        <rect x="99.616356" y="1109.6163" width="306.62302" height="250.29333" rx="11.038428" fill="#fde7f1" stroke="#b03a72" stroke-width="3.23272" id="rect63-2" />
+        <text x="122" y="1144" font-family="Arial" font-size="17px" font-weight="700" fill="#b03a72" id="text64-7">CASE RECORD</text>
+        <text x="122" y="1182" font-family="Arial" font-size="29px" font-weight="700" fill="#17324d" id="text65-9">Requested item</text>
+        <text x="122" y="1227" font-family="Arial" font-size="20px" font-weight="700" fill="#b03a72" id="text66-5">proposed new concept</text>
+        <text x="113.69939" y="1261.0752" text-anchor="start" font-family="Arial" font-size="23px" font-weight="400" fill="#27343d" id="text68-4"><tspan sodipodi:role="line" id="tspan3" x="113.69939" y="1261.0752">one catalogue offer</tspan><tspan sodipodi:role="line" id="tspan4" x="113.69939" y="1289.8252">request-specific details</tspan><tspan sodipodi:role="line" x="113.69939" y="1318.5752" id="tspan7">complete offer description</tspan><tspan sodipodi:role="line" x="113.69939" y="1347.3252" id="tspan8">exactly as submitted</tspan></text>
+      </g>
+      <g id="entity-user-account" data-entity="User account" transform="translate(-40.319187,-402.87171)">
+        <rect x="2050" y="1405" width="450" height="150" rx="19" fill="#eaf3fb" stroke="#28689d" stroke-width="4" id="rect24" />
+        <text x="2275" y="1454" text-anchor="middle" font-family="Arial, sans-serif" font-size="26px" font-weight="700" fill="#28689d" id="text25">User account</text>
+        <text x="2275" y="1489" text-anchor="middle" font-family="Arial, sans-serif" font-size="22px" font-weight="600" fill="#17384d" id="text26">sioc:UserAccount</text>
+        <text x="2284.5999" y="1518" text-anchor="middle" font-family="Arial, sans-serif" font-size="20" font-weight="400" fill="#2b3942" id="text27"><tspan x="2284.5999" dy="0">identified requester/evaluator</tspan><tspan x="2284.5999" dy="1.22em">can hold scoped Roles</tspan></text>
+      </g>
+      <g id="entity-role" data-entity="Role" transform="translate(-52)">
+        <rect x="2050" y="1615" width="450" height="155" rx="19" fill="#eaf3fb" stroke="#28689d" stroke-width="4" id="rect27" />
+        <text x="2275" y="1664" text-anchor="middle" font-family="Arial, sans-serif" font-size="26px" font-weight="700" fill="#28689d" id="text28">Role</text>
+        <text x="2275" y="1699" text-anchor="middle" font-family="Arial, sans-serif" font-size="22px" font-weight="600" fill="#17384d" id="text72">sioc:Role</text>
+        <text x="2275" y="1741" text-anchor="middle" font-family="Arial, sans-serif" font-size="18px" font-weight="400" fill="#2b3942" id="text84"><tspan x="2275" dy="0" id="tspan74">requester · evaluator · manager</tspan><tspan x="2275" dy="21" id="tspan75">scoped to request, panel, Provider or site</tspan></text>
+      </g>
+      <g id="entity-permission" data-entity="Permission" transform="translate(-52)">
+        <rect x="2050.063" y="1850.0629" width="449.87424" height="133.01996" rx="18.99469" fill="#eaf3fb" stroke="#28689d" stroke-width="4.12575" id="rect84" />
+        <text x="2275" y="1899" text-anchor="middle" font-family="Arial, sans-serif" font-size="26px" font-weight="700" fill="#28689d" id="text86">Permission</text>
+        <text x="2275" y="1934" text-anchor="middle" font-family="Arial, sans-serif" font-size="22px" font-weight="600" fill="#17384d" id="text87">sioca:Permission</text>
+        <text x="2275" y="1976" text-anchor="middle" font-family="Arial, sans-serif" font-size="17px" font-weight="400" fill="#2b3942" id="text88"><tspan x="2275" dy="0" id="tspan87">read · submit · evaluate · update</tspan></text>
+      </g>
+    </g>
+    <g id="entity-funding-source" inkscape:label="Funding source" transform="translate(1079.4332,-397.67403)">
+      <rect x="90.229126" y="765.22913" width="356.88608" height="169.68903" rx="16.471666" fill="#fff3c7" stroke="#a66d00" stroke-width="4.45825" id="rect39-8-1" />
+      <text x="112" y="799" font-family="Arial" font-size="25px" font-weight="700" fill="#17324d" id="text40-2-2">Funding Source</text>
+      <text x="112" y="840" font-family="Arial" font-size="20px" font-weight="700" fill="#a66d00" id="text41-6-5">evorao:FundingSource</text>
+      <text x="112" y="872" text-anchor="start" font-family="Arial" font-size="19px" font-weight="400" fill="#27343d" id="text42-6-0"><tspan sodipodi:role="line" id="tspan14" x="112" y="872">A programme, grant or project</tspan><tspan sodipodi:role="line" id="tspan15" x="112" y="895.75">that may pay some or all access costs</tspan><tspan sodipodi:role="line" x="112" y="919.5" id="tspan22">under stated eligibility criteria</tspan></text>
+    </g>
+  </g>
+  <g inkscape:groupmode="layer" inkscape:label="Review question" id="layer-question">
+    <g id="entity-main-review-question" inkscape:label="Main review question" transform="translate(-15.337494,68.793728)">
+      <rect x="330" y="1945" width="1940" height="155" rx="18" fill="#efecfb" stroke="#6752c7" stroke-width="4" id="rect100" />
+      <text x="352" y="1979" font-family="Arial" font-size="36" font-weight="700" fill="#17324d" id="text101">Main review question</text>
+      <text x="352" y="2025" text-anchor="start" font-family="Arial" font-size="34" font-weight="400" fill="#27343d" id="text102"><tspan x="352" dy="0">Are any essential concepts missing, wrongly separated</tspan><tspan x="352" dy="1.22em">or wrongly connected?</tspan></text>
+    </g>
+  </g>
+  <g id="g1" inkscape:label="Subtype additional upper layer group">
+    <text x="1857.0787" y="444.12836" font-family="Arial" font-size="18px" font-weight="700" fill="#526974" id="text9-5" style="fill:#15745f;fill-opacity:1;stroke:none;stroke-opacity:1">subtype</text>
+  </g>
+  <metadata id="metadata119">
+    <rdf:RDF>
+      <cc:Work rdf:about="">
+        <dc:title>Question 1 of 5 - Are the main catalogue, people and access concepts present?</dc:title>
+      </cc:Work>
+    </rdf:RDF>
+  </metadata>
+</svg>

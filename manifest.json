@@ -1,0 +1,25 @@
+{
+  "baselineSha256": "e52c8b1b8325988c86e01e4eed8477cc371f687a9e236843e896954e57aec754",
+  "evaluationRound": "Round 1",
+  "files": {
+    ".github/workflows/deploy-pages.yml": "481b62d9ed70a6666ab13882c6de2239fe007bab89c156fd87a450ed733dc4d2",
+    "index.html": "63b2591b6a7c41ea686688994b43f60825a35d5a5be63425b4e2dbc683f4dd0d",
+    "partner-review.html": "dcc4774b345d8350eaf559b01c26100eda21bde055e25d90eecaa1a1f1fcded3",
+    "round/round1/00-four-layer-method.svg": "39b0bb9f92524643431d80fcf4cbf37a2066581405c1ed2b58f3fd932e196445",
+    "round/round1/00-review-instructions.svg": "a21f7581525648c77540b7ecd865fa823a49cc0ab6f4c0b9a950c2ff6d094fe4",
+    "round/round1/01-connected-concepts.svg": "7379bd17b08ed46746ecc57ff05a0e0dc882e127285f404ac1f0f4c4104e91e8",
+    "round/round1/02-service-description.svg": "74d81ab6ba13c2dfda8eb21f1e97dfa146e7ca68f341b6589de11ead1554fef7",
+    "round/round1/03-product-families.svg": "5ae2bb3e544800568f00118778706d3651bebe8e18727ea175a8a3b59669ab25",
+    "round/round1/04-access-path.svg": "229e59628746f0b886aca8195e69be4c16021d49d29939b7d0e57bc18860edaf",
+    "round/round1/index.html": "20cd44332a1c693230869bd0267e14dc91eca35ba97720e12e3a0a129408ba8e",
+    "round/round1/review-model.json": "d99f273ab102b3f62e228fd631fec20e64c0aabb287a7386b5b12ada8a4fb884"
+  },
+  "modelFingerprint": "d99f273ab102b3f62e228fd631fec20e64c0aabb287a7386b5b12ada8a4fb884",
+  "modelVersion": "bounded-1.0",
+  "packageFingerprint": "600079d93e3bdb07e3b3d58e8ee6ec4cbdb3a2a89d0f747ee79b79e690806f4c",
+  "packageId": "2026-10-23-partner-review-round-1",
+  "packageRevision": "1.2.2",
+  "precedingPackageFingerprint": "4b33e925f18859f0ab8dfc2fe6d4a3478561522ccc9a394e659121a64f26e6d5",
+  "roundId": "round1",
+  "packageFingerprintAlgorithm": "SHA-256 of sorted JSON file-hash map; HTML packageFingerprint values normalized to empty strings; manifest excluded"
+}

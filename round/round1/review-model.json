@@ -1,0 +1,712 @@
+[
+  {
+    "name": "Access request",
+    "plain": "A request for one or more catalogue Products or Services.",
+    "properties": [
+      {
+        "cardinality": "1",
+        "evidence": "Accepted baseline field; proposed target profile, not a universal MMR obligation.",
+        "label": "identifier",
+        "meaning": "Stable case or exchange reference for this application; not an arbitrary database row key. Visibility is governed separately.",
+        "occurrence": "must have one",
+        "reuse": "dct:identifier candidate",
+        "type": "Identifier"
+      },
+      {
+        "cardinality": "1",
+        "evidence": "Accepted baseline field; proposed target profile, not a universal MMR obligation.",
+        "label": "requester account",
+        "meaning": "The requester account (sioc:UserAccount) for this access case.",
+        "occurrence": "must have one",
+        "reuse": "proposed has-requester relation; range sioc:UserAccount",
+        "type": "sioc:UserAccount"
+      },
+      {
+        "cardinality": "1..*",
+        "evidence": "Accepted baseline field; proposed target profile, not a universal MMR obligation.",
+        "label": "requested item",
+        "meaning": "One Product or Service requested in this application.",
+        "occurrence": "must have one or more",
+        "reuse": "new relation candidate",
+        "type": "Requested item"
+      },
+      {
+        "cardinality": "1",
+        "evidence": "Accepted baseline field; proposed target profile, not a universal MMR obligation.",
+        "label": "project context",
+        "meaning": "Structured Project context linked to this application.",
+        "occurrence": "must have one",
+        "reuse": "proposed relation; foaf:Project is comparison only",
+        "type": "Project context"
+      },
+      {
+        "cardinality": "1",
+        "evidence": "Accepted baseline field; proposed target profile, not a universal MMR obligation.",
+        "label": "submitted at",
+        "meaning": "When the application was submitted, distinct from draft creation.",
+        "occurrence": "must have one",
+        "reuse": "new submission-time candidate",
+        "type": "Date and time"
+      },
+      {
+        "cardinality": "0..1",
+        "evidence": "Accepted baseline field; proposed target profile, not a universal MMR obligation.",
+        "label": "preferred period",
+        "meaning": "Preferred time window for access.",
+        "occurrence": "may have one",
+        "reuse": "OWL-Time/profile candidate",
+        "type": "Time interval"
+      },
+      {
+        "cardinality": "0..1",
+        "evidence": "IMM/MMR ISID_Application_motivation; target optionality is a Task 3 proposal.",
+        "label": "application motivation",
+        "meaning": "Why the requested services support this project; distinct from the general project summary.",
+        "occurrence": "may have one",
+        "reuse": "proposed profile property",
+        "type": "Text"
+      }
+    ],
+    "term": "proposed new concept"
+  },
+  {
+    "name": "Project context",
+    "plain": "The scientific reason for requesting access and related project details.",
+    "properties": [
+      {
+        "cardinality": "1",
+        "evidence": "Accepted baseline field; proposed target profile, not a universal MMR obligation.",
+        "label": "title",
+        "meaning": "Human-readable title of the project.",
+        "occurrence": "must have one",
+        "reuse": "dct:title candidate",
+        "type": "Text"
+      },
+      {
+        "cardinality": "1",
+        "evidence": "Accepted baseline field; proposed target profile, not a universal MMR obligation.",
+        "label": "description",
+        "meaning": "What the project intends to study or achieve.",
+        "occurrence": "must have one",
+        "reuse": "dct:description candidate",
+        "type": "Text"
+      },
+      {
+        "cardinality": "0..*",
+        "evidence": "Accepted baseline field; proposed target profile, not a universal MMR obligation.",
+        "label": "participating organisation",
+        "meaning": "Organisation responsible for, or participating in, the project.",
+        "occurrence": "may have several",
+        "reuse": "FOAF / W3C ORG relation pattern to review",
+        "type": "foaf:Organization"
+      },
+      {
+        "cardinality": "0..1",
+        "evidence": "Accepted baseline field; proposed target profile, not a universal MMR obligation.",
+        "label": "period",
+        "meaning": "Planned or actual dates when they matter to access planning.",
+        "occurrence": "may have one",
+        "reuse": "OWL-Time or date-profile candidate",
+        "type": "Time interval"
+      }
+    ],
+    "term": "proposed new concept"
+  },
+  {
+    "name": "Requested item",
+    "plain": "One requested catalogue offer with request-specific details.",
+    "properties": [
+      {
+        "cardinality": "1",
+        "evidence": "Accepted baseline field; proposed target profile, not a universal MMR obligation.",
+        "label": "catalogue offer",
+        "meaning": "The EVORAO Product or Service requested by this line, linked by IRI.",
+        "occurrence": "must have one",
+        "reuse": "proposed requests relation with range evorao:ProductOrService; a cross-ontology range is intentional",
+        "type": "evorao:ProductOrService"
+      },
+      {
+        "cardinality": "0..*",
+        "evidence": "Accepted baseline field; proposed target profile, not a universal MMR obligation.",
+        "label": "request-specific need",
+        "meaning": "Option, adaptation, timing or specification applying only to this item.",
+        "occurrence": "may have several",
+        "reuse": "CCCEV or local relation candidate",
+        "type": "Text / cv:InformationRequirement"
+      },
+      {
+        "cardinality": "0..*",
+        "evidence": "Accepted baseline field; proposed target profile, not a universal MMR obligation.",
+        "label": "requested funding",
+        "meaning": "Funding route requested for this item when applicable.",
+        "occurrence": "may have several",
+        "reuse": "new request-specific relation; range may reuse evorao:FundingSource",
+        "type": "Funding source"
+      },
+      {
+        "cardinality": "0..*",
+        "evidence": "IMM/MMR ISID_PM_AP_assigned; per-item placement is a Task 3 proposal.",
+        "label": "assigned provider",
+        "meaning": "Provider assigned to deliver this item, whether or not a separate Access provision record is kept.",
+        "occurrence": "may have several",
+        "reuse": "proposed profile property",
+        "type": "evorao:Provider"
+      },
+      {
+        "cardinality": "0..1",
+        "evidence": "IMM/MMR ISID_PM_service_provision_status; per-item placement is a Task 3 proposal.",
+        "label": "progress status",
+        "meaning": "Current provision progress for this item, such as not started, underway or completed; separate from access and funding decisions.",
+        "occurrence": "may have one",
+        "reuse": "proposed profile property",
+        "type": "skos:Concept"
+      },
+      {
+        "cardinality": "0..1",
+        "evidence": "IMM/MMR ISID_PM_estimated_costs and estimated cost fields.",
+        "label": "estimated cost",
+        "meaning": "Estimated cost for this item. Include currency with a numeric amount, or explain a cost that cannot yet be quantified. A quotation is not required.",
+        "occurrence": "may have one",
+        "reuse": "proposed profile property",
+        "type": "Amount and currency / Text"
+      },
+      {
+        "cardinality": "0..1",
+        "evidence": "IMM/MMR ISID_PM_final_costs and final cost fields.",
+        "label": "final cost",
+        "meaning": "Final actual cost for this item. Include currency with a numeric amount. This may differ from the user's charge and does not require an invoice.",
+        "occurrence": "may have one",
+        "reuse": "proposed profile property",
+        "type": "Amount and currency / Text"
+      }
+    ],
+    "term": "proposed new concept"
+  },
+  {
+    "name": "Access channel",
+    "plain": "Optional description of the web or API route through which access can be requested.",
+    "properties": [
+      {
+        "cardinality": "1",
+        "evidence": "Accepted baseline field; proposed target profile, not a universal MMR obligation.",
+        "label": "channel type",
+        "meaning": "Web page, ordering API or another governed access route.",
+        "occurrence": "must have one",
+        "reuse": "proposed relation and governed SKOS scheme",
+        "type": "skos:Concept"
+      },
+      {
+        "cardinality": "1",
+        "evidence": "Accepted baseline field; proposed target profile, not a universal MMR obligation.",
+        "label": "endpoint URL",
+        "meaning": "Address used to open the page or call the API.",
+        "occurrence": "must have one",
+        "reuse": "schema:url or schema:EntryPoint URL pattern candidate",
+        "type": "IRI"
+      },
+      {
+        "cardinality": "1",
+        "evidence": "Accepted baseline field; proposed target profile, not a universal MMR obligation.",
+        "label": "operated by",
+        "meaning": "Provider or access-coordinating Agent responsible for this channel.",
+        "occurrence": "must have one",
+        "reuse": "proposed operated-by relation",
+        "type": "foaf:Agent / evorao:Provider"
+      }
+    ],
+    "term": "optional interoperability context; not an IMM/MMR metadata entity"
+  },
+  {
+    "name": "Access evaluation",
+    "plain": "An individual or collective evaluation of a request or requested items.",
+    "properties": [
+      {
+        "cardinality": "1..*",
+        "evidence": "Accepted baseline field; proposed target profile, not a universal MMR obligation.",
+        "label": "evaluates",
+        "meaning": "The whole request or selected requested items assessed in this record.",
+        "occurrence": "must have one or more",
+        "reuse": "candidate reuse of schema:itemReviewed; its expected type is schema:Thing",
+        "type": "Access request / Requested item"
+      },
+      {
+        "cardinality": "0..1 draft; 1 issued",
+        "evidence": "Accepted baseline field; proposed target profile, not a universal MMR obligation.",
+        "label": "issued by",
+        "meaning": "Person responsible for an individual assessment, or identified body responsible for a collective conclusion. This is distinct from the account entering it.",
+        "occurrence": "optional in draft; required when issued",
+        "reuse": "proposed responsible-issuer relation",
+        "type": "foaf:Person / identified collective foaf:Agent"
+      },
+      {
+        "cardinality": "0..1",
+        "evidence": "User-described operational requirement / proposed website profile.",
+        "label": "recorded by account",
+        "meaning": "User account that enters this record. It may belong to an evaluator or panel representative; it does not by itself identify the responsible issuer.",
+        "occurrence": "may have one",
+        "reuse": "proposed profile property",
+        "type": "sioc:UserAccount"
+      },
+      {
+        "cardinality": "0..1",
+        "evidence": "Accepted baseline field; proposed target profile, not a universal MMR obligation.",
+        "label": "evaluation panel",
+        "meaning": "Optional identified panel used in this review. It may be the issuer of a collective conclusion; a panel is not required for individual assessments.",
+        "occurrence": "may have one",
+        "reuse": "proposed panel relation",
+        "type": "Evaluation panel"
+      },
+      {
+        "cardinality": "0..*",
+        "evidence": "Accepted baseline field; proposed target profile, not a universal MMR obligation.",
+        "label": "criterion",
+        "meaning": "A stated judgement rule considered in this evaluation.",
+        "occurrence": "may have several",
+        "reuse": "CCCEV Criterion reuse candidate",
+        "type": "cv:Criterion"
+      },
+      {
+        "cardinality": "0..*",
+        "evidence": "Accepted baseline field; proposed target profile, not a universal MMR obligation.",
+        "label": "evidence considered",
+        "meaning": "Application information or documents used in this assessment.",
+        "occurrence": "may have several",
+        "reuse": "CCCEV Evidence reuse candidate",
+        "type": "cv:Evidence"
+      },
+      {
+        "cardinality": "0..1 draft; 1 issued",
+        "evidence": "Accepted baseline field; proposed target profile, not a universal MMR obligation.",
+        "label": "conclusion",
+        "meaning": "The recommendation, such as eligible, ineligible or more information needed.",
+        "occurrence": "optional in draft; required when issued",
+        "reuse": "proposed conclusion relation",
+        "type": "skos:Concept / Text"
+      },
+      {
+        "cardinality": "0..1",
+        "evidence": "Accepted baseline field; proposed target profile, not a universal MMR obligation.",
+        "label": "rationale",
+        "meaning": "A short explanation of the conclusion.",
+        "occurrence": "may have one",
+        "reuse": "schema:reviewBody candidate",
+        "type": "Text"
+      },
+      {
+        "cardinality": "0..*",
+        "evidence": "Accepted baseline field; proposed target profile, not a universal MMR obligation.",
+        "label": "based on evaluation",
+        "meaning": "Earlier, separately retained evaluations used to reach this conclusion. A collective conclusion is another Access evaluation, not a replacement for its individual inputs.",
+        "occurrence": "may have several",
+        "reuse": "proposed relation between evaluation records",
+        "type": "Access evaluation"
+      },
+      {
+        "cardinality": "0..1",
+        "evidence": "Accepted baseline field; proposed target profile, not a universal MMR obligation.",
+        "label": "conclusion method",
+        "meaning": "How a collective conclusion was reached, such as consensus, majority vote or arbitration.",
+        "occurrence": "may have one",
+        "reuse": "proposed method relation",
+        "type": "skos:Concept / Text"
+      },
+      {
+        "cardinality": "0..1 draft; 1 issued",
+        "evidence": "Accepted baseline field; proposed target profile, not a universal MMR obligation.",
+        "label": "issued at",
+        "meaning": "When this completed evaluation was issued.",
+        "occurrence": "optional in draft; required when issued",
+        "reuse": "dct:issued candidate",
+        "type": "Date and time"
+      }
+    ],
+    "term": "proposed new concept; candidate subclass of schema:Review"
+  },
+  {
+    "name": "Evaluation panel",
+    "plain": "An optional identified group of people responsible for collective assessment.",
+    "properties": [
+      {
+        "cardinality": "1",
+        "evidence": "Accepted baseline field; proposed target profile, not a universal MMR obligation.",
+        "label": "name",
+        "meaning": "Human-readable name of the panel.",
+        "occurrence": "must have one",
+        "reuse": "foaf:name or dct:title candidate",
+        "type": "Text"
+      },
+      {
+        "cardinality": "1..*",
+        "evidence": "Accepted baseline field; proposed target profile, not a universal MMR obligation.",
+        "label": "member",
+        "meaning": "Person belonging to this panel. Website accounts and their permissions remain separate.",
+        "occurrence": "must have one or more",
+        "reuse": "foaf:member candidate; Person constraint in this profile",
+        "type": "foaf:Person"
+      },
+      {
+        "cardinality": "0..1",
+        "evidence": "Accepted baseline field; proposed target profile, not a universal MMR obligation.",
+        "label": "identifier",
+        "meaning": "Stable panel identifier when panels are exchanged or reused.",
+        "occurrence": "may have one",
+        "reuse": "dct:identifier candidate",
+        "type": "Identifier"
+      }
+    ],
+    "term": "proposed optional concept; candidate subclass of foaf:Group"
+  },
+  {
+    "name": "Access decision",
+    "plain": "What was approved, refused or made conditional.",
+    "properties": [
+      {
+        "cardinality": "1..*",
+        "evidence": "Accepted baseline field; proposed target profile, not a universal MMR obligation.",
+        "label": "decides access for",
+        "meaning": "Whole request or one or more requested items affected by this decision.",
+        "occurrence": "must have one or more",
+        "reuse": "new concerns relation",
+        "type": "Access request or Requested item"
+      },
+      {
+        "cardinality": "1",
+        "evidence": "Accepted baseline field; proposed target profile, not a universal MMR obligation.",
+        "label": "outcome",
+        "meaning": "Approved, refused, conditional, revision requested or another governed outcome.",
+        "occurrence": "must have one",
+        "reuse": "SKOS concept scheme candidate",
+        "type": "skos:Concept"
+      },
+      {
+        "cardinality": "0..*",
+        "evidence": "Accepted baseline field; proposed target profile, not a universal MMR obligation.",
+        "label": "informed by evaluation",
+        "meaning": "An evaluation considered in this decision; when a panel review is used this is normally the collective evaluation based on the individual ones.",
+        "occurrence": "may have several",
+        "reuse": "proposed informed-by relation",
+        "type": "Access evaluation"
+      },
+      {
+        "cardinality": "1..*",
+        "evidence": "Accepted baseline field; proposed target profile, not a universal MMR obligation.",
+        "label": "responsible Agent",
+        "meaning": "Person, organisation or panel responsible in the decision-maker role.",
+        "occurrence": "must have one or more",
+        "reuse": "foaf:Agent range with a proposed responsible-actor relation",
+        "type": "foaf:Agent"
+      },
+      {
+        "cardinality": "1",
+        "evidence": "Accepted baseline field; proposed target profile, not a universal MMR obligation.",
+        "label": "issued at",
+        "meaning": "When the decision was recorded.",
+        "occurrence": "must have one",
+        "reuse": "proposed decision-time relation; DCTERMS date profile candidate",
+        "type": "Date and time"
+      },
+      {
+        "cardinality": "0..1",
+        "evidence": "Accepted baseline field; proposed target profile, not a universal MMR obligation.",
+        "label": "rationale",
+        "meaning": "Reason for the outcome, with appropriate visibility.",
+        "occurrence": "may have one",
+        "reuse": "dct:description candidate",
+        "type": "Text"
+      },
+      {
+        "cardinality": "0..*",
+        "evidence": "Accepted baseline field; proposed target profile, not a universal MMR obligation.",
+        "label": "condition",
+        "meaning": "Condition attached to approval or provision.",
+        "occurrence": "may have several",
+        "reuse": "CCCEV first; ODRL only for machine-actionable policy",
+        "type": "cv:InformationRequirement / cv:Constraint; optional ODRL constraint"
+      }
+    ],
+    "term": "proposed new concept"
+  },
+  {
+    "name": "User account",
+    "plain": "The account used by an identified person on an access website.",
+    "properties": [
+      {
+        "cardinality": "1",
+        "evidence": "Accepted baseline field; proposed target profile, not a universal MMR obligation.",
+        "label": "account holder",
+        "meaning": "The identified physical Person who holds this online account. The Person can be a member of / affiliated with an Organisation. This optional link is proposed for the access model: org:memberOf is a reuse candidate, not an existing EVORAO property.",
+        "occurrence": "must have one",
+        "reuse": "sioc:account_of from User account to Person; inverse foaf:account",
+        "type": "foaf:Person"
+      },
+      {
+        "cardinality": "0..*",
+        "evidence": "Accepted baseline field; proposed target profile, not a universal MMR obligation.",
+        "label": "role",
+        "meaning": "A scoped website role assigned to this account.",
+        "occurrence": "may have several",
+        "reuse": "candidate direct reuse of sioc:has_function",
+        "type": "sioc:Role"
+      }
+    ],
+    "term": "candidate direct reuse: sioc:UserAccount"
+  },
+  {
+    "name": "Role",
+    "plain": "What an account may do, within a stated scope.",
+    "properties": [
+      {
+        "cardinality": "1",
+        "evidence": "Accepted baseline field; proposed target profile, not a universal MMR obligation.",
+        "label": "name",
+        "meaning": "Human-readable role name, such as requester, evaluator, provider manager or webmaster.",
+        "occurrence": "must have one",
+        "reuse": "sioc:name candidate",
+        "type": "Text"
+      },
+      {
+        "cardinality": "1..*",
+        "evidence": "Accepted baseline field; proposed target profile, not a universal MMR obligation.",
+        "label": "permission",
+        "meaning": "Action type that this role may perform.",
+        "occurrence": "must have one or more",
+        "reuse": "candidate direct reuse of sioca:has_permission",
+        "type": "sioca:Permission"
+      },
+      {
+        "cardinality": "1..*",
+        "evidence": "Accepted baseline field; proposed target profile, not a universal MMR obligation.",
+        "label": "scope",
+        "meaning": "Resource to which the role applies, such as one Provider, panel, request, evaluation or site.",
+        "occurrence": "must have one or more",
+        "reuse": "candidate direct reuse of sioc:has_scope; the published property has no fixed range",
+        "type": "Resource"
+      }
+    ],
+    "term": "candidate direct reuse: sioc:Role"
+  },
+  {
+    "name": "Permission",
+    "plain": "An action allowed by a Role, such as read, submit or update.",
+    "properties": [
+      {
+        "cardinality": "1",
+        "evidence": "Accepted baseline field; proposed target profile, not a universal MMR obligation.",
+        "label": "label",
+        "meaning": "Short name of the allowed action.",
+        "occurrence": "must have one",
+        "reuse": "rdfs:label",
+        "type": "Text"
+      },
+      {
+        "cardinality": "1",
+        "evidence": "Accepted baseline field; proposed target profile, not a universal MMR obligation.",
+        "label": "description",
+        "meaning": "Plain explanation of what the allowed action permits.",
+        "occurrence": "must have one",
+        "reuse": "dct:description candidate",
+        "type": "Text"
+      }
+    ],
+    "term": "candidate direct reuse: sioca:Permission"
+  },
+  {
+    "name": "Access provision",
+    "plain": "Optional record of detailed work, delivery or output.",
+    "properties": [
+      {
+        "cardinality": "1",
+        "evidence": "Accepted baseline field; proposed target profile, not a universal MMR obligation.",
+        "label": "access request",
+        "meaning": "The approved request whose provision is documented.",
+        "occurrence": "must have one",
+        "reuse": "proposed relation",
+        "type": "Access request"
+      },
+      {
+        "cardinality": "1..*",
+        "evidence": "Accepted baseline field; proposed target profile, not a universal MMR obligation.",
+        "label": "fulfilled item",
+        "meaning": "Requested item whose fulfilment is documented by this Provision record.",
+        "occurrence": "must have one or more",
+        "reuse": "new fulfils relation",
+        "type": "Requested item"
+      },
+      {
+        "cardinality": "1",
+        "evidence": "Accepted baseline field; proposed target profile, not a universal MMR obligation.",
+        "label": "provider",
+        "meaning": "Provider responsible for the information in this Provision record and, when relevant, for carrying out the recorded provision.",
+        "occurrence": "must have one",
+        "reuse": "proposed provider relation with evorao:Provider range",
+        "type": "evorao:Provider"
+      },
+      {
+        "cardinality": "0..1",
+        "evidence": "Accepted baseline field; proposed target profile, not a universal MMR obligation.",
+        "label": "provision status",
+        "meaning": "Current state of the recorded work or delivery. Simple item progress may instead be tracked on the Requested item without creating a Provision record.",
+        "occurrence": "may have one",
+        "reuse": "new provision-status relation + its own SKOS concept scheme",
+        "type": "skos:Concept"
+      },
+      {
+        "cardinality": "0..1",
+        "evidence": "Accepted baseline field; proposed target profile, not a universal MMR obligation.",
+        "label": "actual period",
+        "meaning": "Period of work or delivery documented by this Provision record.",
+        "occurrence": "may have one",
+        "reuse": "neutral actual-period relation with OWL-Time range",
+        "type": "Time interval"
+      },
+      {
+        "cardinality": "0..*",
+        "evidence": "Accepted baseline field; proposed target profile, not a universal MMR obligation.",
+        "label": "delivered output",
+        "meaning": "Material, data, report or another output documented as delivered.",
+        "occurrence": "may have several",
+        "reuse": "proposed delivered-output relation; exact range profile to review",
+        "type": "Resource or delivery record"
+      },
+      {
+        "cardinality": "0..*",
+        "evidence": "Accepted baseline field; proposed target profile, not a universal MMR obligation.",
+        "label": "actual cost line",
+        "meaning": "Final cost line for an item or Service, shipping, travel, or another stated component.",
+        "occurrence": "may have several",
+        "reuse": "same neutral cost-line pattern as Invoice; procurement alignment optional",
+        "type": "Monetary amount + governed line type"
+      }
+    ],
+    "term": "proposed new concept"
+  },
+  {
+    "name": "Quotation",
+    "plain": "The offered price, when a quotation is used.",
+    "properties": [
+      {
+        "cardinality": "1 each",
+        "evidence": "Accepted baseline field; proposed target profile, not a universal MMR obligation.",
+        "label": "quotation reference and version",
+        "meaning": "Stable reference and exact version.",
+        "occurrence": "must have each",
+        "reuse": "candidate FRAPO hasReferenceNumber plus local version profile",
+        "type": "Identifier + version"
+      },
+      {
+        "cardinality": "1..*",
+        "evidence": "Accepted baseline field; proposed target profile, not a universal MMR obligation.",
+        "label": "priced item",
+        "meaning": "Requested item covered by the quotation.",
+        "occurrence": "one or more",
+        "reuse": "line-price relation candidate",
+        "type": "Requested item"
+      },
+      {
+        "cardinality": "1..*",
+        "evidence": "Accepted baseline field; proposed target profile, not a universal MMR obligation.",
+        "label": "estimated cost line",
+        "meaning": "A repeatable estimated cost line for an item or Service, shipping, travel, or another stated component.",
+        "occurrence": "one or more",
+        "reuse": "FRAPO monetary value/currency plus proposed typed cost-component pattern",
+        "type": "Proposed Cost component"
+      },
+      {
+        "cardinality": "1; 0..1",
+        "evidence": "Accepted baseline field; proposed target profile, not a universal MMR obligation.",
+        "label": "issuer and validity",
+        "meaning": "Issuing Agent and optional validity period.",
+        "occurrence": "one issuer; validity may be added",
+        "reuse": "candidate FRAPO isSubmittedBy and hasQuotationDate plus local validity relation",
+        "type": "Agent + interval"
+      }
+    ],
+    "term": "candidate for reuse: frapo:Quotation"
+  },
+  {
+    "name": "Invoice",
+    "plain": "The bill, when invoicing is used.",
+    "properties": [
+      {
+        "cardinality": "1",
+        "evidence": "Accepted baseline field; proposed target profile, not a universal MMR obligation.",
+        "label": "invoice reference",
+        "meaning": "Stable invoice identifier.",
+        "occurrence": "one",
+        "reuse": "candidate FRAPO hasReferenceNumber",
+        "type": "Identifier"
+      },
+      {
+        "cardinality": "1..*",
+        "evidence": "Accepted baseline field; proposed target profile, not a universal MMR obligation.",
+        "label": "billed provision/item",
+        "meaning": "Provision or requested items being billed.",
+        "occurrence": "one or more",
+        "reuse": "neutral relation; ePO/UBL mapping optional",
+        "type": "Provision / Requested item"
+      },
+      {
+        "cardinality": "1..*",
+        "evidence": "Accepted baseline field; proposed target profile, not a universal MMR obligation.",
+        "label": "final cost line",
+        "meaning": "A repeatable billed cost line for an item or Service, shipping, travel, or another stated component.",
+        "occurrence": "one or more",
+        "reuse": "FRAPO monetary value/currency plus proposed typed cost-component pattern",
+        "type": "Proposed Cost component"
+      },
+      {
+        "cardinality": "1 each",
+        "evidence": "Accepted baseline field; proposed target profile, not a universal MMR obligation.",
+        "label": "issue date and issuer",
+        "meaning": "When and by whom the invoice was issued.",
+        "occurrence": "must have each",
+        "reuse": "candidate FRAPO hasInvoiceDate and isSubmittedBy",
+        "type": "Date + Agent"
+      }
+    ],
+    "term": "candidate for reuse: frapo:Invoice"
+  },
+  {
+    "name": "User feedback",
+    "plain": "What the requester says after access was provided.",
+    "properties": [
+      {
+        "cardinality": "1..*",
+        "evidence": "Accepted baseline field; proposed target profile, not a universal MMR obligation.",
+        "label": "feedback target",
+        "meaning": "The Access request, one or more Requested items, a Provision record, or the catalogue Product or Service that the end user reviews.",
+        "occurrence": "one or more",
+        "reuse": "candidate for reuse: schema:itemReviewed",
+        "type": "Access request / Requested item / Access provision / evorao:ProductOrService"
+      },
+      {
+        "cardinality": "1",
+        "evidence": "Accepted baseline field; proposed target profile, not a universal MMR obligation.",
+        "label": "review author",
+        "meaning": "Physical Person who provides the end-user review.",
+        "occurrence": "one",
+        "reuse": "candidate for reuse: schema:author with local Person constraint",
+        "type": "foaf:Person"
+      },
+      {
+        "cardinality": "1",
+        "evidence": "Accepted baseline field; proposed target profile, not a universal MMR obligation.",
+        "label": "review date",
+        "meaning": "Date or date-time when the review was created.",
+        "occurrence": "one",
+        "reuse": "candidate for reuse: schema:dateCreated",
+        "type": "Date or date-time"
+      },
+      {
+        "cardinality": "0..1",
+        "evidence": "Accepted baseline field; proposed target profile, not a universal MMR obligation.",
+        "label": "review body",
+        "meaning": "The end user's textual feedback under the applicable privacy rules.",
+        "occurrence": "may have one",
+        "reuse": "candidate for reuse: schema:reviewBody",
+        "type": "Text"
+      }
+    ],
+    "term": "candidate for reuse: schema:UserReview"
+  }
+]
