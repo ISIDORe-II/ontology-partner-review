@@ -22,8 +22,16 @@ jobs:
       - name: Stage public site only
         run: |
           mkdir _site
-          cp index.html partner-review.html _site/
+          cp index.html _site/
           cp -R round _site/
+          # Keep previously shared bookmarks working without maintaining a second form.
+          printf '%s\n' '<!doctype html><html lang="en"><meta charset="utf-8"><title>Round 1 review</title><meta http-equiv="refresh" content="0;url=round/round1/index.html"><a href="round/round1/index.html">Open the Round 1 review</a></html>' > _site/partner-review.html
+      - name: Render the feedback summary from its Markdown source
+        run: |
+          python3 -m venv "$RUNNER_TEMP/feedback-renderer"
+          py="$RUNNER_TEMP/feedback-renderer/bin/python"
+          echo 'Markdown==3.8.2 --hash=sha256:5c83764dbd4e00bdd94d85a19b8d55ccca20fe35b2e678a1422b380324dd5f24' | "$py" -m pip install --require-hashes --only-binary=:all: --no-deps -r /dev/stdin
+          "$py" .github/scripts/render_feedback.py round/round1/feedback/index.md _site/round/round1/feedback/index.html
       - uses: actions/upload-pages-artifact@56afc609e74202658d3ffba0e8f6dda462b719fa # v3
         with:
           path: _site
