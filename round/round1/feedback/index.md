@@ -1,5 +1,7 @@
 # Round 1 feedback: changes for Round 2
 
+**Naming update (1 December 2026).** Following the ISIDORe II WP3 consultation and agreement with the coordinator, the working name RACO was replaced by [RAMO, the Resource Access Management Ontology](https://github.com/ISIDORe-II/ramo-ontology). The summary below retains the original consultation wording and working identifiers.
+
 18 forms from 8 organisations, plus feedback at the WP3 meeting. Joint reviews count as one form. Of the 18 forms, 13 did not give permission to publish identifiable answers. The summary below does not attribute comments to individuals.
 
 **RACO — Resource Access Case Ontology.** The access-management ontology developed in ISIDORe II describes the information infrastructures can record and exchange about requests for access, their evaluation, decisions and delivery. The proposed prefix is `raco:`; the namespace IRI is not yet fixed. In the tables, `raco:` names are working names for the review, not published IRIs. Reused terms keep their original prefixes.
